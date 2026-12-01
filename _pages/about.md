@@ -149,7 +149,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
   <li><span>[2023]</span> Recipient of the Foshan Specialty Medical Catheters Innovation and Entrepreneurship Scholarship.</li>
   <li><span>[2021]</span> <strong>National Scholarship for Undergraduates.</strong></li>
   <li><span>[2021]</span> National Second Prize, China Undergraduate Mathematical Contest in Modeling.</li>
-  <li><span>[2020]</span> Second Prize, Guangdong–Hong Kong–Macao Mathematical and Financial Modeling Competition.</li>
+  <li><span>[2020]</span> Second Prize, “GBA Cup” Guangdong–Hong Kong–Macao Financial Mathematics Modeling Competition.</li>
 </ul>
 
 </section>
