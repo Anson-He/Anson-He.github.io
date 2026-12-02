@@ -62,18 +62,11 @@ My research works toward secure and trustworthy AI, with a particular interest i
 <div class="research-project-list">
   <article class="research-project">
     <h3>Research and Application of Key Privacy-Preserving Technologies Against Malicious AI Image Editing</h3>
-    <p class="research-project__meta"><span>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></span><span class="research-project__date">Jul. 2026 – Present</span></p>
-    <ul>
-      <li>We proposed <strong>Conditional Flow Hijacking</strong>. It adds a small perturbation to the reference image to redirect its guidance during editing, so the model no longer uses identity features from the reference image when generating the output.</li>
-      <li>We proposed <strong>Structure Disruption</strong> to protect images from diffusion-based inpainting. It disrupts contour formation in the inpainted region early in denoising, making it harder for the model to generate coherent inpainting results in the protected area.</li>
-    </ul>
+    <p class="research-project__meta"><span class="research-project__date">Jul. 2026 – Present</span></p>
   </article>
   <article class="research-project">
     <h3>Research on Visual Adversarial Perturbation Toward the Protection of Digital Properties and Privacy</h3>
-    <p class="research-project__meta"><span>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></span><span class="research-project__date">Oct. 2023 – Oct. 2026</span></p>
-    <ul>
-      <li>We proposed <strong>Deferred Poisoning</strong>. A poisoned model can still perform normally during training and routine validation, but it becomes more sensitive to small perturbations and natural noise after deployment, making performance degradation more likely.</li>
-    </ul>
+    <p class="research-project__meta"><span class="research-project__date">Oct. 2023 – Oct. 2026</span></p>
   </article>
 </div>
 
