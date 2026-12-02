@@ -55,47 +55,26 @@ My research works toward secure and trustworthy AI, with a particular interest i
 
 </section>
 
-<section id="patents-copyrights" class="content-section" markdown="1">
-
-<div class="section-head"><h2>Patents & Copyrights</h2><span class="section-rule" aria-hidden="true"></span></div>
-
-<ul class="patent-list">
-  <li><strong>[Granted Patent]</strong> Chuntao Jiang, Guanshou Gan, Xuncan Xiao, <strong>Yuhao He</strong>, et al., “A Method and Device for Pest and Disease Identification Based on a Residual Network,” Chinese Invention Patent No. ZL202210536421.0, Foshan University, Grant Publication No. CN115035511B, granted Nov. 3, 2026. <a href="https://patents.google.com/patent/CN115035511A/zh">[Application publication]</a></li>
-  <li><strong>[Software Copyright]</strong> Foshan Dayan Data Technology Co., Ltd., <strong>Yuhao He</strong>, et al., “Strawberry Pest and Disease Identification Mini Program V1.0,” Software Copyright Registration No. 2022SRA003183, National Copyright Administration of the People’s Republic of China, Nov. 7, 2021.</li>
-</ul>
-
-</section>
-
 <section id="research-projects" class="content-section" markdown="1">
 
 <div class="section-head"><h2>Research Projects</h2><span class="section-rule" aria-hidden="true"></span></div>
 
-<div class="experience-list">
-  <div class="experience-row">
-    <a class="experience-row__logo" href="https://www.must.edu.mo/en" aria-label="Macau University of Science and Technology">
-      <img src="{{ '/images/institutions/must-emblem.jpg' | relative_url }}" alt="" width="88" height="88" loading="lazy">
-    </a>
-    <div class="experience-row__content">
-      <p><strong>Research and Application of Key Privacy-Preserving Technologies Against Malicious AI Image Editing</strong><span>Jul. 2026 – Aug. 2028</span></p>
-      <p><em>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></em></p>
-      <ul>
-        <li>We proposed <strong>Conditional Flow Hijacking</strong>. It adds a small perturbation to the reference image to redirect its guidance during editing, so the model no longer uses identity features from the reference image when generating the output.</li>
-        <li>We proposed <strong>Structure Disruption</strong> to protect images from localized diffusion-based editing. It disrupts contour formation in the edited region early in denoising, making coherent edits harder to generate in the protected area.</li>
-      </ul>
-    </div>
-  </div>
-  <div class="experience-row">
-    <a class="experience-row__logo" href="https://www.must.edu.mo/en" aria-label="Macau University of Science and Technology">
-      <img src="{{ '/images/institutions/must-emblem.jpg' | relative_url }}" alt="" width="88" height="88" loading="lazy">
-    </a>
-    <div class="experience-row__content">
-      <p><strong>Research on Visual Adversarial Perturbation Toward the Protection of Digital Properties and Privacy</strong><span>Oct. 2023 – Oct. 2026</span></p>
-      <p><em>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></em></p>
-      <ul>
-        <li>We proposed <strong>Deferred Poisoning</strong>. A poisoned model can still perform normally during training and routine validation, but it becomes more sensitive to small perturbations and natural noise after deployment, making performance degradation more likely.</li>
-      </ul>
-    </div>
-  </div>
+<div class="research-project-list">
+  <article class="research-project">
+    <h3>Research and Application of Key Privacy-Preserving Technologies Against Malicious AI Image Editing</h3>
+    <p class="research-project__meta"><span>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></span><span class="research-project__date">Jul. 2026 – Present</span></p>
+    <ul>
+      <li>We proposed <strong>Conditional Flow Hijacking</strong>. It adds a small perturbation to the reference image to redirect its guidance during editing, so the model no longer uses identity features from the reference image when generating the output.</li>
+      <li>We proposed <strong>Structure Disruption</strong> to protect images from localized diffusion-based editing. It disrupts contour formation in the edited region early in denoising, making coherent edits harder to generate in the protected area.</li>
+    </ul>
+  </article>
+  <article class="research-project">
+    <h3>Research on Visual Adversarial Perturbation Toward the Protection of Digital Properties and Privacy</h3>
+    <p class="research-project__meta"><span>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></span><span class="research-project__date">Oct. 2023 – Oct. 2026</span></p>
+    <ul>
+      <li>We proposed <strong>Deferred Poisoning</strong>. A poisoned model can still perform normally during training and routine validation, but it becomes more sensitive to small perturbations and natural noise after deployment, making performance degradation more likely.</li>
+    </ul>
+  </article>
 </div>
 
 </section>
@@ -139,6 +118,17 @@ My research works toward secure and trustworthy AI, with a particular interest i
     </div>
   </div>
 </div>
+
+</section>
+
+<section id="patents-copyrights" class="content-section" markdown="1">
+
+<div class="section-head"><h2>Patents & Copyrights</h2><span class="section-rule" aria-hidden="true"></span></div>
+
+<ul class="patent-list">
+  <li><strong>[Granted Patent]</strong> Chuntao Jiang, Guanshou Gan, Xuncan Xiao, <strong>Yuhao He</strong>, et al., “A Method and Device for Pest and Disease Identification Based on a Residual Network,” Chinese Invention Patent No. ZL202210536421.0, Foshan University, Grant Publication No. CN115035511B, granted Nov. 3, 2026. <a href="https://patents.google.com/patent/CN115035511A/zh">[Application publication]</a></li>
+  <li><strong>[Software Copyright]</strong> Foshan Dayan Data Technology Co., Ltd., <strong>Yuhao He</strong>, et al., “Strawberry Pest and Disease Identification Mini Program V1.0,” Software Copyright Registration No. 2022SRA003183, National Copyright Administration of the People’s Republic of China, Nov. 7, 2021.</li>
+</ul>
 
 </section>
 
