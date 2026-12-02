@@ -66,9 +66,9 @@ My research works toward secure and trustworthy AI, with a particular interest i
 
 </section>
 
-<section id="internship-experience" class="content-section" markdown="1">
+<section id="research-projects" class="content-section" markdown="1">
 
-<div class="section-head"><h2>Internship &amp; Research Projects</h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="section-head"><h2>Research Projects</h2><span class="section-rule" aria-hidden="true"></span></div>
 
 <div class="experience-list">
   <div class="experience-row">
@@ -96,6 +96,25 @@ My research works toward secure and trustworthy AI, with a particular interest i
       </ul>
     </div>
   </div>
+</div>
+
+</section>
+
+<section id="internship-experience" class="content-section" markdown="1">
+
+<div class="section-head"><h2>Internship Experience</h2><span class="section-rule" aria-hidden="true"></span></div>
+
+<div class="experience-list">
+  <div class="experience-row">
+    <a class="experience-row__logo" href="https://lib-services.um.edu.mo/streaming/co_vod/LIB_CO_2019_071" aria-label="Zhuhai UM Science &amp; Technology Research Institute">
+      <span aria-hidden="true" style="display: block; width: 100%; height: 100%; background: url('{{ '/images/institutions/zumri-logo.jpg' | relative_url }}') 2% center / 425% no-repeat"></span>
+    </a>
+    <div class="experience-row__content">
+      <p><strong>Zhuhai UM Science &amp; Technology Research Institute</strong><span>Jul. 2023 – Sep. 2023</span></p>
+      <p><em>Research Assistant</em></p>
+      <p>Developed an AI-powered virtual fashion model generation system using SAM and Stable Diffusion to generate images of models wearing specified garments, reducing the need for traditional photoshoots. Deployed the system via Flask as a web service for e-commerce product displays.</p>
+    </div>
+  </div>
   <div class="experience-row">
     <a class="experience-row__logo" href="https://www.joyy.com/" target="_blank" rel="noopener noreferrer">
       <img src="{{ '/images/companies/joyy-logo.jpg' | relative_url }}" alt="JOYY logo" width="112" height="64" loading="lazy">
@@ -104,6 +123,19 @@ My research works toward secure and trustworthy AI, with a particular interest i
       <p><strong>JOYY, Guangzhou</strong><span>Feb. 2023 – Jun. 2023</span></p>
       <p><em>Algorithm Intern</em></p>
       <p>Improved the detection of policy-violating promotional content on social media platforms by optimizing content filtering rules, reducing the false-negative rate from 12% to 5%.</p>
+    </div>
+  </div>
+  <div class="experience-row">
+    <a class="experience-row__logo" href="https://dayandata.cn/" target="_blank" rel="noopener noreferrer">
+      <img src="{{ '/images/companies/dayan-data-logo.png' | relative_url }}" alt="Foshan Dayan Data logo" width="88" height="88" loading="lazy">
+    </a>
+    <div class="experience-row__content">
+      <p><strong>Foshan Dayan Data Technology Co., Ltd.</strong><span>Jun. 2021 – Aug. 2021</span></p>
+      <p><em>Algorithm and Development Intern</em></p>
+      <ul>
+        <li>Contributed to the development of a deep learning-based strawberry disease and pest recognition system, achieving 89% accuracy across 14 categories.</li>
+        <li>Led the development of a WeChat mini-program deployed in local strawberry farms, resulting in a registered software copyright.</li>
+      </ul>
     </div>
   </div>
 </div>
