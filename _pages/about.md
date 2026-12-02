@@ -97,14 +97,6 @@ My research works toward secure and trustworthy AI, with a particular interest i
     </div>
   </div>
   <div class="experience-row">
-    <div class="experience-row__logo" aria-hidden="true">{% include icon.html name="scholar" %}</div>
-    <div class="experience-row__content">
-      <p><strong>Zhuhai UM Science &amp; Technology Research Institute</strong><span>Jul. 2023 – Sep. 2023</span></p>
-      <p><em>Research Assistant</em></p>
-      <p>Developed an AI-powered virtual fashion model generation system using SAM and Stable Diffusion to generate images of models wearing specified garments, reducing the need for traditional photoshoots. Deployed the system via Flask as a web service for e-commerce product displays.</p>
-    </div>
-  </div>
-  <div class="experience-row">
     <a class="experience-row__logo" href="https://www.joyy.com/" target="_blank" rel="noopener noreferrer">
       <img src="{{ '/images/companies/joyy-logo.jpg' | relative_url }}" alt="JOYY logo" width="112" height="64" loading="lazy">
     </a>
