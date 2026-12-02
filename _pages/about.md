@@ -79,8 +79,8 @@ My research works toward secure and trustworthy AI, with a particular interest i
       <p><strong>Research and Application of Key Privacy-Preserving Technologies Against Malicious AI Image Editing</strong><span>Jul. 2026 – Aug. 2028</span></p>
       <p><em>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></em></p>
       <ul>
-        <li>We proposed <strong>Conditional Flow Hijacking</strong>. It adds a small perturbation to the reference image to redirect its guidance during editing, so the model no longer uses identity features from the reference image when generating the output. <a href="https://neurips.cc/virtual/2026/poster/156139">Escape the Context Manifold · NeurIPS 2026</a></li>
-        <li>We proposed <strong>Structure Disruption</strong> to protect images from localized diffusion-based editing. It disrupts contour formation in the edited region early in denoising, making coherent edits harder to generate in the protected area. <a href="https://arxiv.org/abs/2505.19425">Structure Disruption · arXiv</a></li>
+        <li>We proposed <strong>Conditional Flow Hijacking</strong>. It adds a small perturbation to the reference image to redirect its guidance during editing, so the model no longer uses identity features from the reference image when generating the output.</li>
+        <li>We proposed <strong>Structure Disruption</strong> to protect images from localized diffusion-based editing. It disrupts contour formation in the edited region early in denoising, making coherent edits harder to generate in the protected area.</li>
       </ul>
     </div>
   </div>
@@ -92,7 +92,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
       <p><strong>Research on Visual Adversarial Perturbation Toward the Protection of Digital Properties and Privacy</strong><span>Oct. 2023 – Oct. 2026</span></p>
       <p><em>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></em></p>
       <ul>
-        <li>We proposed <strong>Deferred Poisoning</strong>. A poisoned model can still perform normally during training and routine validation, but it becomes more sensitive to small perturbations and natural noise after deployment, making performance degradation more likely. <a href="https://doi.org/10.1609/aaai.v40i26.39318">Deferred Poisoning · AAAI 2026</a></li>
+        <li>We proposed <strong>Deferred Poisoning</strong>. A poisoned model can still perform normally during training and routine validation, but it becomes more sensitive to small perturbations and natural noise after deployment, making performance degradation more likely.</li>
       </ul>
     </div>
   </div>
