@@ -65,7 +65,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
     <p class="research-project__meta"><span>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></span><span class="research-project__date">Jul. 2026 – Present</span></p>
     <ul>
       <li>We proposed <strong>Conditional Flow Hijacking</strong>. It adds a small perturbation to the reference image to redirect its guidance during editing, so the model no longer uses identity features from the reference image when generating the output.</li>
-      <li>We proposed <strong>Structure Disruption</strong> to protect images from localized diffusion-based editing. It disrupts contour formation in the edited region early in denoising, making coherent edits harder to generate in the protected area.</li>
+      <li>We proposed <strong>Structure Disruption</strong> to protect images from diffusion-based inpainting. It disrupts contour formation in the inpainted region early in denoising, making it harder for the model to generate coherent inpainting results in the protected area.</li>
     </ul>
   </article>
   <article class="research-project">
