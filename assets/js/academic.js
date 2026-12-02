@@ -15,6 +15,24 @@
   if (media.addEventListener) media.addEventListener('change', onChange);
   sync();
 
+  const wechat = document.querySelector('[data-copy-wechat]');
+  const copyStatus = document.querySelector('[data-copy-status]');
+  if (wechat && copyStatus) {
+    let feedbackTimer;
+    wechat.addEventListener('click', async () => {
+      const account = wechat.dataset.copyWechat;
+      clearTimeout(feedbackTimer);
+      copyStatus.textContent = '';
+      try {
+        await navigator.clipboard.writeText(account);
+        copyStatus.textContent = 'WeChat ID copied';
+        feedbackTimer = setTimeout(() => { copyStatus.textContent = ''; }, 2800);
+      } catch (error) {
+        copyStatus.textContent = 'Copy manually: ' + account;
+      }
+    });
+  }
+
   // Record homepage geography separately; keep the existing footer counter.
   if (location.hostname === 'anson-he.github.io' && location.pathname === '/') {
     const pixel = document.createElement('img');
