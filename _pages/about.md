@@ -68,9 +68,42 @@ My research works toward secure and trustworthy AI, with a particular interest i
 
 <section id="internship-experience" class="content-section" markdown="1">
 
-<div class="section-head"><h2>Internship Experience</h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="section-head"><h2>Internship &amp; Research Projects</h2><span class="section-rule" aria-hidden="true"></span></div>
 
 <div class="experience-list">
+  <div class="experience-row">
+    <a class="experience-row__logo" href="https://www.must.edu.mo/en" aria-label="Macau University of Science and Technology">
+      <img src="{{ '/images/institutions/must-emblem.jpg' | relative_url }}" alt="" width="88" height="88" loading="lazy">
+    </a>
+    <div class="experience-row__content">
+      <p><strong>Research and Application of Key Privacy-Preserving Technologies Against Malicious AI Image Editing</strong><span>Jul. 2026 – Aug. 2028</span></p>
+      <p><em>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></em></p>
+      <ul>
+        <li>We proposed <strong>Conditional Flow Hijacking</strong>. It adds a small perturbation to the reference image to redirect its guidance during editing, so the model no longer uses identity features from the reference image when generating the output. <a href="https://neurips.cc/virtual/2026/poster/156139">Escape the Context Manifold · NeurIPS 2026</a></li>
+        <li>We proposed <strong>Structure Disruption</strong> to protect images from localized diffusion-based editing. It disrupts contour formation in the edited region early in denoising, making coherent edits harder to generate in the protected area. <a href="https://arxiv.org/abs/2505.19425">Structure Disruption · arXiv</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="experience-row">
+    <a class="experience-row__logo" href="https://www.must.edu.mo/en" aria-label="Macau University of Science and Technology">
+      <img src="{{ '/images/institutions/must-emblem.jpg' | relative_url }}" alt="" width="88" height="88" loading="lazy">
+    </a>
+    <div class="experience-row__content">
+      <p><strong>Research on Visual Adversarial Perturbation Toward the Protection of Digital Properties and Privacy</strong><span>Oct. 2023 – Oct. 2026</span></p>
+      <p><em>Macau University of Science and Technology · Supervisor: <a href="https://jinyutian.github.io/">Jinyu Tian</a></em></p>
+      <ul>
+        <li>We proposed <strong>Deferred Poisoning</strong>. A poisoned model can still perform normally during training and routine validation, but it becomes more sensitive to small perturbations and natural noise after deployment, making performance degradation more likely. <a href="https://doi.org/10.1609/aaai.v40i26.39318">Deferred Poisoning · AAAI 2026</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="experience-row">
+    <div class="experience-row__logo" aria-hidden="true">{% include icon.html name="scholar" %}</div>
+    <div class="experience-row__content">
+      <p><strong>Zhuhai UM Science &amp; Technology Research Institute</strong><span>Jul. 2023 – Sep. 2023</span></p>
+      <p><em>Research Assistant</em></p>
+      <p>Developed an AI-powered virtual fashion model generation system using SAM and Stable Diffusion to generate images of models wearing specified garments, reducing the need for traditional photoshoots. Deployed the system via Flask as a web service for e-commerce product displays.</p>
+    </div>
+  </div>
   <div class="experience-row">
     <a class="experience-row__logo" href="https://www.joyy.com/" target="_blank" rel="noopener noreferrer">
       <img src="{{ '/images/companies/joyy-logo.jpg' | relative_url }}" alt="JOYY logo" width="112" height="64" loading="lazy">
@@ -79,19 +112,6 @@ My research works toward secure and trustworthy AI, with a particular interest i
       <p><strong>JOYY, Guangzhou</strong><span>Feb. 2023 – Jun. 2023</span></p>
       <p><em>Algorithm Intern</em></p>
       <p>Improved the detection of policy-violating promotional content on social media platforms by optimizing content filtering rules, reducing the false-negative rate from 12% to 5%.</p>
-    </div>
-  </div>
-  <div class="experience-row">
-    <a class="experience-row__logo" href="https://dayandata.cn/" target="_blank" rel="noopener noreferrer">
-      <img src="{{ '/images/companies/dayan-data-logo.png' | relative_url }}" alt="Foshan Dayan Data logo" width="88" height="88" loading="lazy">
-    </a>
-    <div class="experience-row__content">
-      <p><strong>Foshan Dayan Data Technology Co., Ltd.</strong><span>Jun. 2021 – Aug. 2021</span></p>
-      <p><em>Algorithm and Development Intern</em></p>
-      <ul>
-        <li>Contributed to the development of a deep learning-based strawberry disease and pest recognition system, achieving 89% accuracy across 14 categories.</li>
-        <li>Led the development of a WeChat mini-program deployed in local strawberry farms, resulting in a registered software copyright.</li>
-      </ul>
     </div>
   </div>
 </div>
