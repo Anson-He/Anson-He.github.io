@@ -55,25 +55,6 @@ My research works toward secure and trustworthy AI, with a particular interest i
 
 </section>
 
-<section id="research-projects" class="content-section" markdown="1">
-
-<div class="section-head"><h2>Research Projects</h2><span class="section-rule" aria-hidden="true"></span></div>
-
-<p class="research-project-intro">I’ve worked with Prof. <a href="https://jinyutian.github.io/">Jinyu Tian</a> on these projects at Macau University of Science and Technology.</p>
-
-<div class="research-project-list">
-  <article class="research-project">
-    <h3>Research and Application of Key Privacy-Preserving Technologies Against Malicious AI Image Editing</h3>
-    <p class="research-project__date">Jul. 2026 – Present</p>
-  </article>
-  <article class="research-project">
-    <h3>Research on Visual Adversarial Perturbation Toward the Protection of Digital Properties and Privacy</h3>
-    <p class="research-project__date">Oct. 2023 – Oct. 2026</p>
-  </article>
-</div>
-
-</section>
-
 <section id="internship-experience" class="content-section" markdown="1">
 
 <div class="section-head"><h2>Internship Experience</h2><span class="section-rule" aria-hidden="true"></span></div>
