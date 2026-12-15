@@ -13,7 +13,7 @@ redirect_from:
 
 <div class="section-head"><h2>About</h2><span class="section-rule" aria-hidden="true"></span></div>
 
-I am a Ph.D. student in Artificial Intelligence in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at [Macau University of Science and Technology](https://www.must.edu.mo/en). My advisor is Prof. [Jinyu Tian](https://jinyutian.github.io/), and I expect to graduate in June 2028.
+I am a Ph.D. student in Artificial Intelligence in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at [Macau University of Science and Technology](https://www.must.edu.mo/en). My advisor is Prof. [Jinyu Tian](https://jinyutian.github.io/), and I&nbsp;expect&nbsp;to&nbsp;graduate&nbsp;in&nbsp;June&nbsp;2028.
 
 My research focuses on secure and trustworthy AI, particularly on **protecting visual content from malicious generative editing**. My current research interests include:
 
