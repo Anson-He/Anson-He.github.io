@@ -13,15 +13,15 @@ redirect_from:
 
 <div class="section-head"><h2>About</h2><span class="section-rule" aria-hidden="true"></span></div>
 
-I am a Ph.D. student in Artificial Intelligence (expected graduation: 2028.06) in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at the [Macau University of Science and Technology](https://www.must.edu.mo/en), under the supervision of Prof. [Jinyu Tian](https://jinyutian.github.io/).
+I am a Ph.D. student in Artificial Intelligence in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at [Macau University of Science and Technology](https://www.must.edu.mo/en). My advisor is Prof. [Jinyu Tian](https://jinyutian.github.io/), and I expect to graduate in June 2028.
 
-My research works toward secure and trustworthy AI, with a particular interest in **protecting visual content from malicious generative editing**. My current research directions include:
+My research focuses on secure and trustworthy AI, particularly on **protecting visual content from malicious generative editing**. My current research interests include:
 
 - Adversarial Machine Learning
 - Data Poisoning and Protection
 - AI-Generated Content Security
 
-<div class="callout">I am looking for <strong>research internships</strong> and <strong>postdoctoral opportunities</strong> (available to start remotely before graduation). Please feel free to <a href="mailto:3250004430@student.must.edu.mo">get in touch</a>.</div>
+<div class="callout">I am looking for <strong>research internships</strong> and <strong>postdoctoral opportunities</strong>. I am available to start a postdoctoral position remotely before graduation. Please feel free to <a href="mailto:3250004430@student.must.edu.mo">get in touch</a>.</div>
 
 </section>
 
