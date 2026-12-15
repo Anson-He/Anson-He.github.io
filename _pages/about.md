@@ -18,8 +18,8 @@ I am a Ph.D. student in Artificial Intelligence in the [Faculty of Innovation En
 My research focuses on secure and trustworthy AI, particularly on **protecting visual content from malicious generative editing**. My current research interests include:
 
 - Adversarial Machine Learning
-- Data Poisoning and Protection
-- AI-Generated Content Security
+- Data Poisoning
+- Generative AI Security
 
 <div class="callout">I am looking for <strong>research internships</strong> and <strong>postdoctoral opportunities</strong>. I am available to start a postdoctoral position remotely before graduation. Please feel free to <a href="mailto:3250004430@student.must.edu.mo">get in touch</a>.</div>
 
