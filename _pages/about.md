@@ -13,17 +13,15 @@ redirect_from:
 
 <div class="section-head"><h2>About</h2><span class="section-rule" aria-hidden="true"></span></div>
 
-I am a Ph.D. student in Artificial Intelligence in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at [Macau University of Science and Technology](https://www.must.edu.mo/en), advised by Prof. [Jinyu Tian](https://jinyutian.github.io/). I expect to graduate in June 2028.
+I am a Ph.D. student in Artificial Intelligence (expected graduation: 2028.06) in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at the [Macau University of Science and Technology](https://www.must.edu.mo/en), under the supervision of Prof. [Jinyu Tian](https://jinyutian.github.io/).
 
-I study **AI security**, focusing on how to protect photos from unauthorized AI editing and how data poisoning affects model robustness after deployment.
-
-My research interests include:
+My research works toward secure and trustworthy AI, with a particular interest in **protecting visual content from malicious generative editing**. My current research directions include:
 
 - Adversarial Machine Learning
 - Data Poisoning and Protection
-- Generative AI Security
+- AI-Generated Content Security
 
-<div class="callout">I am open to <strong>research internships</strong> and <strong>postdoctoral opportunities</strong>. I am also available for remote collaboration before graduation. Feel free to <a href="mailto:3250004430@student.must.edu.mo">contact me</a>.</div>
+<div class="callout">I am looking for <strong>research internships</strong> and <strong>postdoctoral opportunities</strong> (available to start remotely before graduation). Please feel free to <a href="mailto:3250004430@student.must.edu.mo">get in touch</a>.</div>
 
 </section>
 
