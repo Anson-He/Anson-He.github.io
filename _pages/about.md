@@ -15,7 +15,7 @@ redirect_from:
 
 I am a Ph.D. student in Artificial Intelligence in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at [Macau University of Science and Technology](https://www.must.edu.mo/en), advised by Prof. [Jinyu Tian](https://jinyutian.github.io/). I expect to graduate in June 2028.
 
-I study **AI security and privacy**, focusing on how to protect photos from unauthorized AI editing and how data poisoning affects model robustness after deployment.
+My research focuses on **AI security**, with a particular interest in protecting images from malicious editing with generative models.
 
 My research interests include:
 
