@@ -13,15 +13,15 @@ redirect_from:
 
 <div class="section-head"><h2>About</h2><span class="section-rule" aria-hidden="true"></span></div>
 
-I am a Ph.D. student in Artificial Intelligence (expected graduation: 2028.06) in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at the [Macau University of Science and Technology](https://www.must.edu.mo/en), under the supervision of Prof. [Jinyu Tian](https://jinyutian.github.io/).
+I am a Ph.D. student in Artificial Intelligence at [Macau University of Science and Technology](https://www.must.edu.mo/en), advised by Prof. [Jinyu Tian](https://jinyutian.github.io/). I expect to graduate in June 2028.
 
-My research works toward secure and trustworthy AI, with a particular interest in **protecting visual content from malicious generative editing**. My current research directions include:
+My research focuses on **AI security and privacy**, particularly on protecting visual content against malicious generative editing. My research interests include:
 
 - Adversarial Machine Learning
 - Data Poisoning and Protection
-- AI-Generated Content Security
+- Generative AI Security
 
-<div class="callout">I am looking for <strong>research internships</strong> and <strong>postdoctoral opportunities</strong> (available to start remotely before graduation). Please feel free to <a href="mailto:3250004430@student.must.edu.mo">get in touch</a>.</div>
+<div class="callout">I am open to <strong>research internships</strong> and <strong>postdoctoral opportunities</strong>. I am also available for remote collaboration before graduation. Feel free to <a href="mailto:3250004430@student.must.edu.mo">contact me</a>.</div>
 
 </section>
 
@@ -32,7 +32,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
 <ul class="news-list">
 {% assign combined_news = site.data.auto_news | concat: site.data.manual_news | sort: "date" | reverse %}
 {% for item in combined_news %}
-  <li><span class="date">{{ item.date }}</span><div>{{ item.text | replace: 'NeurIPS 2026', '<strong>NeurIPS 2026</strong>' | replace: 'AAAI 2026', '<strong>AAAI 2026</strong>' }}{% if item.url %} <a href="{{ item.url }}">[{{ item.label | default: "Link" }}]</a>{% endif %}</div></li>
+  <li><span class="date">{{ item.date }}</span><div>{{ item.text | replace: 'Escape the Context Manifold', '<em>Escape the Context Manifold</em>' | replace: 'Deferred Poisoning', '<em>Deferred Poisoning</em>' | replace: 'NeurIPS 2026', '<strong>NeurIPS 2026</strong>' | replace: 'AAAI 2026', '<strong>AAAI 2026</strong>' }}{% if item.url %} <a href="{{ item.url }}">[{{ item.label | default: "Link" }}]</a>{% endif %}</div></li>
 {% endfor %}
 </ul>
 
@@ -40,7 +40,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
 
 <section id="publications" class="content-section" markdown="1">
 
-<div class="section-head"><h2>Publications</h2><span class="section-rule" aria-hidden="true"></span></div>
+<div class="section-head"><h2>Publications</h2><span class="section-rule" aria-hidden="true"></span><span class="author-note">* Corresponding author</span></div>
 
 <div class="publication-list">
 {% assign sorted_publications = site.publications | sort: "date" | reverse %}
@@ -77,7 +77,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
     <div class="experience-row__content">
       <p><strong>JOYY, Guangzhou</strong><span>Feb. 2023 – Jun. 2023</span></p>
       <p><em>Algorithm Intern</em></p>
-      <p>Improved the detection of policy-violating promotional content on social media platforms by optimizing content filtering rules, reducing the false-negative rate from 12% to 5%.</p>
+      <p>Improved the detection of policy-violating promotional content on social media platforms by optimizing content filtering rules, reducing the false-negative rate from <b>12% to 5%</b>.</p>
     </div>
   </div>
   <div class="experience-row">
@@ -88,7 +88,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
       <p><strong>Foshan Dayan Data Technology Co., Ltd.</strong><span>Jun. 2021 – Aug. 2021</span></p>
       <p><em>Algorithm and Development Intern</em></p>
       <ul>
-        <li>Contributed to the development of a deep learning-based strawberry disease and pest recognition system, achieving 89% accuracy across 14 categories.</li>
+        <li>Contributed to the development of a deep learning-based strawberry disease and pest recognition system, achieving <b>89% accuracy across 14 categories</b>.</li>
         <li>Led the development of a WeChat mini-program deployed in local strawberry farms, resulting in a registered software copyright.</li>
       </ul>
     </div>
@@ -118,7 +118,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
       <img src="{{ '/images/institutions/must-emblem.jpg' | relative_url }}" alt="Macau University of Science and Technology emblem" width="88" height="88" loading="lazy">
     </a>
     <div class="education-row__content">
-      <p><strong>Macau University of Science and Technology</strong><span>Sept. 2025 – present</span></p>
+      <p><strong>Macau University of Science and Technology</strong><span>Sep. 2025 – Present</span></p>
       <p>Ph.D. in Artificial Intelligence, Faculty of Innovation Engineering</p>
       <p>GPA: 3.85/4.0</p>
       <p>Supervisor: Prof. <a href="https://jinyutian.github.io/">Jinyu Tian</a></p>
@@ -129,7 +129,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
       <img src="{{ '/images/institutions/must-emblem.jpg' | relative_url }}" alt="Macau University of Science and Technology emblem" width="88" height="88" loading="lazy">
     </a>
     <div class="education-row__content">
-      <p><strong>Macau University of Science and Technology</strong><span>Sept. 2023 – Jun. 2025</span></p>
+      <p><strong>Macau University of Science and Technology</strong><span>Sep. 2023 – Jun. 2025</span></p>
       <p>M.S. in Intelligent Technology, Faculty of Innovation Engineering</p>
       <p>GPA: 3.71/4.0</p>
       <p>Supervisor: Prof. <a href="https://jinyutian.github.io/">Jinyu Tian</a></p>
@@ -140,9 +140,9 @@ My research works toward secure and trustworthy AI, with a particular interest i
       <img src="{{ '/images/institutions/foshan-university-logo.png' | relative_url }}" alt="Foshan University emblem" width="88" height="88" loading="lazy">
     </a>
     <div class="education-row__content">
-      <p><strong>Foshan University</strong><span>Sept. 2019 – Jun. 2023</span></p>
+      <p><strong>Foshan University</strong><span>Sep. 2019 – Jun. 2023</span></p>
       <p>B.S. in Mathematics and Applied Mathematics (AI Innovation Class), Department of Mathematics and Big Data</p>
-      <p>GPA: 86.8/100 · Ranking: 5/72</p>
+      <p>Average Score: 86.8/100 · Rank: 5/72</p>
       <p>Supervisor: Prof. <a href="https://www.researchgate.net/profile/Xianwei-Zheng-2">Xianwei Zheng</a></p>
     </div>
   </div>
@@ -155,7 +155,7 @@ My research works toward secure and trustworthy AI, with a particular interest i
 <div class="section-head"><h2>Honors & Awards</h2><span class="section-rule" aria-hidden="true"></span></div>
 
 <ul class="honors-list">
-  <li><span>[2023]</span> Outstanding Undergraduate Graduate, Foshan University.</li>
+  <li><span>[2023]</span> Outstanding Graduate, Foshan University.</li>
   <li><span>[2023]</span> Recipient of the Foshan Specialty Medical Catheters Innovation and Entrepreneurship Scholarship.</li>
   <li><span>[2021]</span> <strong>National Scholarship for Undergraduates.</strong></li>
   <li><span>[2021]</span> National Second Prize, China Undergraduate Mathematical Contest in Modeling.</li>

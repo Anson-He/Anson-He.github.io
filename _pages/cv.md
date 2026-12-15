@@ -9,33 +9,33 @@ redirect_from:
 <h1 class="page-title">Curriculum Vitae</h1>
 
 <p><strong>Yuhao He | 何宇浩</strong><br>
-Ph.D. Student in Artificial Intelligence (expected graduation: 2028.06)<br>
+Ph.D. Student in Artificial Intelligence (expected graduation: June 2028)<br>
 Macau University of Science and Technology · Macau, China<br>
 <a href="mailto:3250004430@student.must.edu.mo">3250004430@student.must.edu.mo</a></p>
 
-<p><a href="{{ '/files/Yuhao_He_CV.pdf' | relative_url }}">[Download CV (English)]</a> · <a href="{{ '/files/Yuhao_He_CV_CN.pdf' | relative_url }}" lang="zh-CN">[下载中文简历]</a></p>
+<p><a href="{{ '/files/Yuhao_He_CV.pdf' | relative_url }}?v=20261215-refresh">[Download CV (English)]</a> · <a href="{{ '/files/Yuhao_He_CV_CN.pdf' | relative_url }}?v=20261215-refresh" lang="zh-CN">[下载中文简历]</a></p>
 
-<p><strong>Research focus:</strong> Secure and trustworthy AI, with a particular interest in protecting visual content from malicious generative editing. Current directions include Adversarial Machine Learning, Data Poisoning and Protection, and AI-Generated Content Security.</p>
+<p><strong>Research focus:</strong> AI security and privacy, with a particular interest in protecting visual content from malicious generative editing. Current directions include Adversarial Machine Learning, Data Poisoning and Protection, and Generative AI Security.</p>
 
 ## Education
 
 <div class="timeline">
   <div class="timeline__item">
-    <p><strong>Macau University of Science and Technology</strong><span>Sept. 2025 – present</span></p>
+    <p><strong>Macau University of Science and Technology</strong><span>Sep. 2025 – Present</span></p>
     <p>Ph.D. in Artificial Intelligence, Faculty of Innovation Engineering</p>
     <p>GPA: 3.85/4.0</p>
     <p>Supervisor: Prof. <a href="https://jinyutian.github.io/">Jinyu Tian</a></p>
   </div>
   <div class="timeline__item">
-    <p><strong>Macau University of Science and Technology</strong><span>Sept. 2023 – Jun. 2025</span></p>
+    <p><strong>Macau University of Science and Technology</strong><span>Sep. 2023 – Jun. 2025</span></p>
     <p>M.S. in Intelligent Technology, Faculty of Innovation Engineering</p>
     <p>GPA: 3.71/4.0</p>
     <p>Supervisor: Prof. <a href="https://jinyutian.github.io/">Jinyu Tian</a></p>
   </div>
   <div class="timeline__item">
-    <p><strong>Foshan University</strong><span>Sept. 2019 – Jun. 2023</span></p>
+    <p><strong>Foshan University</strong><span>Sep. 2019 – Jun. 2023</span></p>
     <p>B.S. in Mathematics and Applied Mathematics (AI Innovation Class), Department of Mathematics and Big Data</p>
-    <p>GPA: 86.8/100 · Ranking: 5/72</p>
+    <p>Average Score: 86.8/100 · Rank: 5/72</p>
     <p>Supervisor: Prof. <a href="https://www.researchgate.net/profile/Xianwei-Zheng-2">Xianwei Zheng</a></p>
   </div>
 </div>
@@ -54,7 +54,7 @@ Macau University of Science and Technology · Macau, China<br>
 ## Honors & Awards
 
 <ul class="honors-list">
-  <li><span>[2023]</span> Outstanding Undergraduate Graduate, Foshan University.</li>
+  <li><span>[2023]</span> Outstanding Graduate, Foshan University.</li>
   <li><span>[2023]</span> Recipient of the Foshan Specialty Medical Catheters Innovation and Entrepreneurship Scholarship.</li>
   <li><span>[2021]</span> <strong>National Scholarship for Undergraduates.</strong></li>
   <li><span>[2021]</span> National Second Prize, China Undergraduate Mathematical Contest in Modeling.</li>
@@ -71,7 +71,7 @@ Macau University of Science and Technology · Macau, China<br>
     <div class="experience-row__content">
       <p><strong>JOYY, Guangzhou</strong><span>Feb. 2023 – Jun. 2023</span></p>
       <p><em>Algorithm Intern</em></p>
-      <p>Improved the detection of policy-violating promotional content on social media platforms by optimizing content filtering rules, reducing the false-negative rate from 12% to 5%.</p>
+      <p>Improved the detection of policy-violating promotional content on social media platforms by optimizing content filtering rules, reducing the false-negative rate from <b>12% to 5%</b>.</p>
     </div>
   </div>
   <div class="experience-row">
@@ -82,7 +82,7 @@ Macau University of Science and Technology · Macau, China<br>
       <p><strong>Foshan Dayan Data Technology Co., Ltd.</strong><span>Jun. 2021 – Aug. 2021</span></p>
       <p><em>Algorithm and Development Intern</em></p>
       <ul>
-        <li>Contributed to the development of a deep learning-based strawberry disease and pest recognition system, achieving 89% accuracy across 14 categories.</li>
+        <li>Contributed to the development of a deep learning-based strawberry disease and pest recognition system, achieving <b>89% accuracy across 14 categories</b>.</li>
         <li>Led the development of a WeChat mini-program deployed in local strawberry farms, resulting in a registered software copyright.</li>
       </ul>
     </div>

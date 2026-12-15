@@ -2,20 +2,20 @@
 {% assign publication_meta = site.data.publication_overrides[publication.dblp_key] %}
 <article class="publication-row{% if publication.image == nil or publication.image == '' %} publication-row--text{% endif %}">
   {% if publication.image and publication.image != "" %}
-  <a class="publication-row__figure" href="{{ publication.paperurl }}" target="_blank" rel="noopener noreferrer" aria-label="Open {{ publication.title | escape }}">
+  <a class="publication-row__figure{% if publication.image contains 'deferred-poisoning' %} publication-row__figure--wide{% endif %}" href="{{ publication.paperurl }}" target="_blank" rel="noopener noreferrer" aria-label="Open {{ publication.title | escape }}">
     <img src="{{ publication.image | relative_url }}" alt="{{ publication.image_alt | default: publication.title | escape }}" loading="lazy">
   </a>
   {% endif %}
 
   <div class="publication-row__content">
-    <p class="publication-row__venue"><span>{{ publication_meta.citation_venue | default: publication.venue | escape }}</span> {{ publication.date | date: "%Y" }}{% if publication_meta.venue_rank %} ({{ publication_meta.venue_rank | escape }}){% endif %}</p>
+    <p class="publication-row__venue" data-venue="{{ publication_meta.citation_venue | default: publication.venue | escape }}"><span>{{ publication_meta.citation_venue | default: publication.venue | escape }}</span> {{ publication.date | date: "%Y" }}{% if publication_meta.venue_rank %} ({{ publication_meta.venue_rank | escape }}){% endif %}</p>
     <h3 class="publication-row__title"><a href="{{ publication.paperurl }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a></h3>
     {% if publication.authors %}<p class="publication-row__authors">{% include publication-authors.html authors=publication.authors corresponding_authors=publication.corresponding_authors %}</p>{% endif %}
 
     <div class="publication-row__links" aria-label="Publication resources">
       {% for link in publication.links %}
         {% assign link_label = link.label | downcase %}
-        {% unless link_label == "dblp" or link_label == "must news" %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }}</a>{% endunless %}
+        {% unless link_label == "dblp" or link_label == "must news" %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{% include resource-icon.html name=link_label %}{{ link.label | escape }}</a>{% endunless %}
       {% endfor %}
       {% if publication.abstract %}
       <details>
@@ -31,7 +31,7 @@
       {% endif %}
       {% if publication.bibtex %}
       <details>
-        <summary>BibTeX</summary>
+        <summary>{% include resource-icon.html name="bibtex" %}BibTeX</summary>
         <pre><code>{{ publication.bibtex | escape }}</code></pre>
       </details>
       {% endif %}
