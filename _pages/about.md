@@ -13,7 +13,7 @@ redirect_from:
 
 <div class="section-head"><h2>About</h2><span class="section-rule" aria-hidden="true"></span></div>
 
-I am a Ph.D. student in Artificial Intelligence in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at [Macau University of Science and Technology](https://www.must.edu.mo/en). My advisor is Prof. [Jinyu Tian](https://jinyutian.github.io/), and I expect to graduate in June&nbsp;2028.
+I am a Ph.D. student in Artificial Intelligence in the [Faculty of Innovation Engineering](https://www.must.edu.mo/en/fie) at [Macau University of Science and Technology](https://www.must.edu.mo/en). My advisor is Assistant Professor [Jinyu Tian](https://jinyutian.github.io/), and I expect to graduate in June&nbsp;2028.
 
 My research focuses on secure and trustworthy AI, particularly on **protecting visual content from malicious generative editing**. My current research interests include:
 
@@ -67,7 +67,7 @@ My research focuses on secure and trustworthy AI, particularly on **protecting v
     <div class="experience-row__content">
       <p><strong>Zhuhai UM Science &amp; Technology Research Institute</strong><span>Jul. 2023 – Sep. 2023</span></p>
       <p><em>Research Assistant</em></p>
-      <p>Developed an AI-powered virtual fashion model generation system using SAM and Stable Diffusion to generate images of models wearing specified garments, reducing the need for traditional photoshoots. Deployed the system via Flask as a web service for e-commerce product displays.</p>
+      <p>Built a virtual fashion model system using SAM and Stable Diffusion to generate images of models wearing specified garments. Deployed it as a Flask web service so e-commerce clients could showcase products with fewer photoshoots.</p>
     </div>
   </div>
   <div class="experience-row">
@@ -77,7 +77,7 @@ My research focuses on secure and trustworthy AI, particularly on **protecting v
     <div class="experience-row__content">
       <p><strong>JOYY, Guangzhou</strong><span>Feb. 2023 – Jun. 2023</span></p>
       <p><em>Algorithm Intern</em></p>
-      <p>Improved the detection of policy-violating promotional content on social media platforms by optimizing content filtering rules, reducing the false-negative rate from <b>12% to 5%</b>.</p>
+      <p>Analyzed social media data and refined risk control rules to detect prohibited promotional content, reducing the false-negative rate from <b>12% to 5%</b>.</p>
     </div>
   </div>
   <div class="experience-row">
@@ -88,8 +88,8 @@ My research focuses on secure and trustworthy AI, particularly on **protecting v
       <p><strong>Foshan Dayan Data Technology Co., Ltd.</strong><span>Jun. 2021 – Aug. 2021</span></p>
       <p><em>Algorithm and Development Intern</em></p>
       <ul>
-        <li>Contributed to the development of a deep learning-based strawberry disease and pest recognition system, achieving <b>89% accuracy across 14 categories</b>.</li>
-        <li>Led the development of a WeChat mini-program deployed in local strawberry farms, resulting in a registered software copyright.</li>
+        <li>Helped develop a deep learning system that identified strawberry pests and diseases with <b>89% accuracy across 14 categories</b>. I am a co-inventor on the resulting Chinese invention patent (ZL202210536421.0).</li>
+        <li>Led the development of a WeChat mini-program deployed on local strawberry farms. The software received copyright registration in 2021.</li>
       </ul>
     </div>
   </div>
@@ -118,10 +118,10 @@ My research focuses on secure and trustworthy AI, particularly on **protecting v
       <img src="{{ '/images/institutions/must-emblem.jpg' | relative_url }}" alt="Macau University of Science and Technology emblem" width="88" height="88" loading="lazy">
     </a>
     <div class="education-row__content">
-      <p><strong>Macau University of Science and Technology</strong><span>Sep. 2025 – Present</span></p>
+      <p><strong>Macau University of Science and Technology</strong><span>Sep. 2025 – Jun. 2028 (Expected)</span></p>
       <p>Ph.D. in Artificial Intelligence, Faculty of Innovation Engineering</p>
       <p>GPA: 3.85/4.0</p>
-      <p>Supervisor: Prof. <a href="https://jinyutian.github.io/">Jinyu Tian</a></p>
+      <p>Supervisor: Assistant Professor <a href="https://jinyutian.github.io/">Jinyu Tian</a></p>
     </div>
   </div>
   <div class="education-row">
@@ -132,7 +132,7 @@ My research focuses on secure and trustworthy AI, particularly on **protecting v
       <p><strong>Macau University of Science and Technology</strong><span>Sep. 2023 – Jun. 2025</span></p>
       <p>M.S. in Intelligent Technology, Faculty of Innovation Engineering</p>
       <p>GPA: 3.71/4.0</p>
-      <p>Supervisor: Prof. <a href="https://jinyutian.github.io/">Jinyu Tian</a></p>
+      <p>Supervisor: Assistant Professor <a href="https://jinyutian.github.io/">Jinyu Tian</a></p>
     </div>
   </div>
   <div class="education-row">
