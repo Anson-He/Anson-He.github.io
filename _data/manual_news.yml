@@ -1,4 +1,8 @@
 # Optional curated updates. These are preserved when publications sync.
+- date: "2026.12"
+  text: "🎉 Our paper <em>Key-Recoverable Conditional Flow Hijacking</em> has been accepted at <strong>ICLR 2027</strong>!"
+  url: "https://openreview.net/forum?id=ws864CxRZs"
+  label: "OpenReview"
 - date: "2026.11"
   text: "📜 Our Chinese invention patent on ResNet-based pest and disease identification was granted (CN115035511B)."
 - date: "2026.09"

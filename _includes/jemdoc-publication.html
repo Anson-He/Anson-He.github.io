@@ -8,7 +8,7 @@
   {% endif %}
 
   <div class="publication-row__content">
-    <p class="publication-row__venue" data-venue="{{ publication_meta.citation_venue | default: publication.venue | escape }}"><span>{{ publication_meta.citation_venue | default: publication.venue | escape }}</span> {{ publication.date | date: "%Y" }}{% if publication_meta.venue_rank %} ({{ publication_meta.venue_rank | escape }}){% endif %}</p>
+    <p class="publication-row__venue" data-venue="{{ publication_meta.citation_venue | default: publication.venue | escape }}"><span>{{ publication_meta.citation_venue | default: publication.venue | escape }}</span> {% if publication.publication_year %}{{ publication.publication_year }}{% else %}{{ publication.date | date: "%Y" }}{% endif %}{% if publication_meta.venue_rank %} ({{ publication_meta.venue_rank | escape }}){% endif %}</p>
     <h3 class="publication-row__title"><a href="{{ publication.paperurl }}" target="_blank" rel="noopener noreferrer">{{ publication.title | escape }}</a></h3>
     {% if publication.authors %}<p class="publication-row__authors">{% include publication-authors.html authors=publication.authors corresponding_authors=publication.corresponding_authors %}</p>{% endif %}
 
